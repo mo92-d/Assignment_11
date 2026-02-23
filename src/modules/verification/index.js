@@ -1,1 +1,0 @@
-// export {default as verifyRouter} from './verify.controller.js'
